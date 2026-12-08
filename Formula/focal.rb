@@ -3,7 +3,7 @@
 class Focal < Formula
   desc "Extract token-efficient codebase context, diffs, and CI logs for LLMs"
   homepage "https://github.com/JacksonFergusonDev/focal"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   head do
@@ -13,23 +13,23 @@ class Focal < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/JacksonFergusonDev/focal/releases/download/v0.5.0/focal-v0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "23dd7bffca435e1d155e16fd352cc8720a8a311bad32e6f700b6c8ee2d49b414"
+      url "https://github.com/JacksonFergusonDev/focal/releases/download/v0.6.0/focal-v0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "83020ee6e3e2d0c298600d71cdbaf692ac2cdee8047014c7d9024695e4cefe46"
     end
     on_intel do
-      url "https://github.com/JacksonFergusonDev/focal/releases/download/v0.5.0/focal-v0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "48d5902814ea5eded84f5b7200042f2d21de5c680e2108891f1cd2242891da8a"
+      url "https://github.com/JacksonFergusonDev/focal/releases/download/v0.6.0/focal-v0.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "fe5eeeb5a7475c7a9557bd29d32fd1d166eae8bb525a8aca6da5666cc75ee499"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/JacksonFergusonDev/focal/releases/download/v0.5.0/focal-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e69b8cf199187b681498330aa4ffd0075e928ecb229b74b73656d12f92bb0526"
+      url "https://github.com/JacksonFergusonDev/focal/releases/download/v0.6.0/focal-v0.6.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0b308256d52869610e626f8b0d30f3d918a06765caeae7a58f14769352e4511a"
     end
     on_intel do
-      url "https://github.com/JacksonFergusonDev/focal/releases/download/v0.5.0/focal-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7f3cc18b4838dc080c7a252137ef82a8c50b8f41479a6901dbce8ce3cfafa494"
+      url "https://github.com/JacksonFergusonDev/focal/releases/download/v0.6.0/focal-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "62e3105eddc5e73f5b09cee449811d0cc1e04be09aaefe9a9f2088d93dac35f5"
     end
   end
 
